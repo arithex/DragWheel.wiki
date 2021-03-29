@@ -1,6 +1,12 @@
-Welcome to the DragWheel wiki!
-
 # FAQ #
+
+#### Q: What is this? How do I use it?
+A: Simply run `DragWheel.exe` in the background while you run Falcon BMS.  Once in flight, click-and-drag (up and down) to adjust your throttle -- without taking hands off mouse and joystick.  
+* In clickable-pit mode => move the mouse cursor away from any cockpit switches, then left-click and drag.
+* In mouselook-mode => drag holding both buttons (left and right) to avoid moving your head while moving the throttle.
+
+#### Q: How do you avoid clicking on random switches in the cockpit?
+* If you have a five-button mouse, you can assign one of the extended buttons (see `DragWheel.exe.config`) to avoid any possibility of accidentally clicking a cockpit switch, or interfering with work in the 2D map screen.
 
 #### Q: Will it affect performance? How much CPU does this consume?
 A: DragWheel.exe uses about 2 seconds of CPU time, per hour of flight.
