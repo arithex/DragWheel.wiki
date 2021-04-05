@@ -5,6 +5,9 @@ A: Simply run `DragWheel.exe` in the background while you run Falcon BMS.  Once 
 * In clickable-pit mode => move the mouse cursor away from any cockpit switches, then left-click and drag.
 * In mouselook-mode => drag holding both buttons (left and right) to avoid moving your head while moving the throttle.
 
+#### Q: This interferes with dragging in the 2D map screen.. is there a hotkey to turn it off/on?
+* Not currently, but you can stop/restart DragWheel.exe at any time.  Waiting until making the jump to 3D world, before starting DragWheel, is probably smart.
+
 #### Q: How do you avoid clicking on random switches in the cockpit?
 * If you have a five-button mouse, you can assign one of the extended buttons (see `DragWheel.exe.config`) to avoid any possibility of accidentally clicking a cockpit switch, or interfering with work in the 2D map screen.
 
