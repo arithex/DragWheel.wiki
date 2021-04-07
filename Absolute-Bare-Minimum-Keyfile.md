@@ -33,7 +33,7 @@ These are the things that either (a) don't have an accessible button or knob in 
 - speedbrakes => press [B] to toggle
 - rudder => press/hold [comma/period] if you don't have z-axis/twist on joystick
 - nose-wheel steering => press [/] to toggle
-- landing gear - press [G] to toggle
+- landing gear => press [G] to toggle
 
 ## Target, shoot, defend ##
 - radar cursor movement => press/hold [shift+Arrows]
