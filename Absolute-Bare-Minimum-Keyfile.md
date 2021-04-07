@@ -16,6 +16,8 @@ The good news is, the list of things for which you really *need* to know the key
 
 These are the things that either (a) don't have an accessible button or knob in the cockpit, or (b) need to be activated quickly, without taking eyes off the bad guy (or the runway).  Obviously, this is not the sum total of things you need to know and learn.  Landing the F-16 successfully, let alone gracefully, takes a lot more than pressing [G] and flying into the ground.  But in terms of keyboard commands you need to memorize?  [G] is basically all you need to know to jump into Training mission #3 and try your hand at landing!  (No wait, even the gear level is clickable, so you don't need to remember [G]. But if you do touch down successfully, you're definitely going to need to hit the [K] key!)
 
+Final note: the list below is for standard "qwerty" US keyboard layout.  Other keyboard layouts may vary -- eg. for DE keyboards, the [/] key is the [-] to the left of the righthand [shift] key.  If you have a fancy ergonomic keyboard, or use a Dvorak layout, you're on your own.
+
 -----------------------------------------------
 # Cheat Sheet #
 
@@ -39,7 +41,7 @@ These are the things that either (a) don't have an accessible button or knob in 
 - radar cursor movement => press/hold [shift+Arrows]
 - tms switch => [shift+Home/End/Del/PgDn]
 - cursor-zero => press [Pgup]
-- missile-step => press [shift+/] on US keyboards; [shift+Dash] on DE keyboards
+- missile-step => press [shift+/] on US keyboards (hold 1s to cycle AA weapons)
 - uncage => press [U]
 - countermeasures (slap-switch) => [S]
 - jammer => press [J] to toggle
