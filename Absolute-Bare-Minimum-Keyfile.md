@@ -1,0 +1,55 @@
+# Absolute Bare Minimum Keyfile for Falcon BMS #
+
+* A one-page-cheat-sheet for pilots absolutely new to Falcon BMS *
+
+The BMS-Minimum.key file contains almost 500 keyboard command bindings -- that's way too much to digest, to get started working through the training missions.
+
+Do you really need to memorize hundreds of keyboard commands, to fly the F-16?  No.  Taxi, takeoff, basic flight and navigation, comms, landing, even employing basic AA and AG weapons -- is a lot to learn, but most of what you need can be accomplished by clicking buttons and switches in the virtual cockpit, when needed.
+
+Learning what those systems are, and how they work, is hard enough in itself -- you shouldn't have to memorize hundreds of keyboard commands that real pilots don't!
+
+The good news is, the list of things for which you really *need* to know the keyboard shortcut (or know the button on your stick or throttle) is pretty short -- it's just about 20 things.  Even that can be broken down further, to begin with basic flying skills (no weapons or countermeasures) or alternatively, jump into instant-action dogfighting (no takeoff/landing/taxiing).
+
+- Bucket 1: basic flight, taxi/takeoff/navigate/land
+- Bucket 2: acquire targets, shoot weapons, defend yourself
+- Bucket 3: helpful to know / quality of life features
+
+These are the things that either (a) don't have an accessible button or knob in the cockpit, or (b) need to be activated quickly, without taking eyes off the bad guy (or the runway).  Obviously, this is not the sum total of things you need to know and learn.  Landing the F-16 successfully, let alone gracefully, takes a lot more than pressing [G] and flying into the ground.  But in terms of keyboard commands you need to memorize?  [G] is basically all you need to know to jump into Training mission #3 and try your hand at landing!  (No wait, actually the gear level is clickable, you don't need to remember [G]. But if you do touch down successfully, you're definitely going to need to hit the [K] key!)
+
+## Basic interaction in the cockpit ##
+
+- basic cockpit 3D view => press [3] to return from any external view or padlock view, etc
+- look around => use the mouse; press [ctrl+3] to toggle between mouselook-mode and clickable-cockpit cursor
+- zoom in/out => mousewheel
+- cockpit buttons => left-click to push buttons, rotate knobs clockwise, flip switches upward
+- switches and knobs => right-click to rotate knobs counterclockwise, flip switches downward
+
+## Taxi, takeoff, fly, land ##
+- wheelbrakes => press/hold [K]
+- speedbrakes => press [B] to toggle
+- rudder => press/hold [comma/period] if you don't have z-axis/twist on joystick
+- nose-wheel steering => press [/] to toggle
+- landing gear - press [G] to toggle
+
+## Target, shoot, defend ##
+- radar cursor movement => press/hold [shift+Arrows]
+- tms switch => [shift+Home/End/Del/PgDn]
+- cursor-zero => press [Pgup]
+- missile-step => press [shift+/] on US keyboards; [shift+Dash] on DE keyboards
+- uncage => press [U]
+- countermeasures (slap-switch) => [S]
+- jammer => press [J] to toggle
+- guns => press/hold [alt+/] or joystick trigger (button1)
+- weapon-release => press/hold [spacebar] or joystick button2
+
+## Other stuff helpful to know ##
+- sun-visor => press [alt+V] to toggle
+- spotlight => press [shift+S] to toggle
+- nightvision => press [N] to toggle
+- hud color => press [alt+H] to cycle (artificial/convenience - doesn't exist in real jet)
+- cursor-enable => press [Insert] to cycle AG weapon submodes
+- manual-range knob => press/hold [alt+F3/F4] to zoom TGP in/out
+- trim => press/hold [ctrl+Home/End/Del/Pgn]
+- trim-reset => press [alt+F1] (artificial/convenience - doesn't exist in real jet)
+- radio comms menu => press one of [QWERTY] to cycle through top-level comms menus
+- multiplayer comms => press [Home] to talk on UHF; [End] for VHF
