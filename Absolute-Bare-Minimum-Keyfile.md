@@ -14,15 +14,19 @@ The good news is, the list of things for which you really *need* to know the key
 - Bucket 2: acquire targets, shoot weapons, defend yourself
 - Bucket 3: helpful to know / quality of life features
 
-These are the things that either (a) don't have an accessible button or knob in the cockpit, or (b) need to be activated quickly, without taking eyes off the bad guy (or the runway).  Obviously, this is not the sum total of things you need to know and learn.  Landing the F-16 successfully, let alone gracefully, takes a lot more than pressing [G] and flying into the ground.  But in terms of keyboard commands you need to memorize?  [G] is basically all you need to know to jump into Training mission #3 and try your hand at landing!  (No wait, actually the gear level is clickable, you don't need to remember [G]. But if you do touch down successfully, you're definitely going to need to hit the [K] key!)
+These are the things that either (a) don't have an accessible button or knob in the cockpit, or (b) need to be activated quickly, without taking eyes off the bad guy (or the runway).  Obviously, this is not the sum total of things you need to know and learn.  Landing the F-16 successfully, let alone gracefully, takes a lot more than pressing [G] and flying into the ground.  But in terms of keyboard commands you need to memorize?  [G] is basically all you need to know to jump into Training mission #3 and try your hand at landing!  (No wait, even the gear level is clickable, so you don't need to remember [G]. But if you do touch down successfully, you're definitely going to need to hit the [K] key!)
+
+-----------------------------------------------
+# Cheat Sheet #
 
 ## Basic interaction in the cockpit ##
-
 - basic cockpit 3D view => press [3] to return from any external view or padlock view, etc
-- look around => use the mouse; press [ctrl+3] to toggle between mouselook-mode and clickable-cockpit cursor
-- zoom in/out => mousewheel
+- look around => press [ctrl+3] to toggle between mouselook-mode and clickable-cockpit cursor
+- zoom in/out => rotate mousewheel (click wheelbutton to return to default FOV)
 - cockpit buttons => left-click to push buttons, rotate knobs clockwise, flip switches upward
 - switches and knobs => right-click to rotate knobs counterclockwise, flip switches downward
+- hide the pilot body => [alt+C][P] to access some of the switches more easily
+- see your framerate => [alt+C][F] to see your CPU and GPU performance metrics
 
 ## Taxi, takeoff, fly, land ##
 - wheelbrakes => press/hold [K]
