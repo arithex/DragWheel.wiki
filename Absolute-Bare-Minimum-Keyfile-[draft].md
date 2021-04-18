@@ -1,6 +1,6 @@
 # Absolute Bare Minimum Keyfile for Falcon BMS #
 
-* A one-page-cheat-sheet for pilots absolutely new to Falcon BMS *
+*A one-page-cheat-sheet for pilots absolutely new to Falcon BMS*
 
 The BMS-Minimum.key file contains almost 500 keyboard command bindings -- that's way too much to digest, to get started working through the training missions.
 
