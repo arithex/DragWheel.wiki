@@ -39,9 +39,10 @@ Final note: the list below is for standard "qwerty" US keyboard layout.  Other k
 
 ## Target, shoot, defend ##
 - radar cursor movement => press/hold [shift+Arrows]
-- tms switch => [shift+Home/End/Del/PgDn]
+- target mgmt switch => [shift+Home/End/Del/PgDn]
+- display mgmt switch => [alt+Home/End] (cycle SOI to left/right MFD and HUD)
 - cursor-zero => press [Pgup]
-- missile-step => press [shift+/] on US keyboards (hold 1s to cycle AA weapons)
+- missile-step => press [shift+/] (hold 1s to cycle AA weapons)
 - uncage => press [U]
 - countermeasures (slap-switch) => [S]
 - jammer => press [J] to toggle
