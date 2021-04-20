@@ -14,7 +14,7 @@ The good news is, the list of things for which you really *need* to know the key
 - Bucket 2: acquire targets, shoot weapons, defend yourself
 - Bucket 3: helpful to know / quality of life features
 
-These are the things that either (a) don't have an accessible button or knob in the cockpit, or (b) need to be activated quickly, without taking eyes off the bad guy (or the runway).  Obviously, this is not the sum total of things you need to know and learn.  Landing the F-16 successfully, let alone gracefully, takes a lot more than pressing [G] and flying into the ground.  But in terms of keyboard commands you need to memorize?  [G] is basically all you need to know to jump into Training mission #3 and try your hand at landing!  (No wait, even the gear level is clickable, so you don't need to remember [G]. But if you do touch down successfully, you're definitely going to need to hit the [K] key!)
+These are the things that either (a) don't have an accessible button or knob in the cockpit, or (b) need to be activated quickly, without taking eyes off the bad guy (or the runway).  Obviously, this is not the sum total of things you need to know and learn.  Landing the F-16 successfully, let alone gracefully, takes a lot more than pressing [G] and flying into the ground.  But in terms of keyboard commands you need to memorize?  [G] is basically all you need to know to jump into Training mission #3 and try your hand at landing!  (No wait, even the gear lever is clickable.. so you don't need to remember [G]. But if you do touch down successfully, you're going to want to know the [K] key to come to a stop!)
 
 Final note: the list below is for standard "qwerty" US keyboard layout.  Other keyboard layouts may vary -- eg. for DE keyboards, the [/] key is the [-] to the left of the righthand [shift] key.  If you have a fancy ergonomic keyboard, or use a Dvorak layout, you're on your own.
 
@@ -34,20 +34,20 @@ Final note: the list below is for standard "qwerty" US keyboard layout.  Other k
 - wheelbrakes => press/hold [K]
 - speedbrakes => press [B] to toggle
 - rudder => press/hold [comma/period] if you don't have z-axis/twist on joystick
-- nose-wheel steering => press [/] to toggle
+- nose-wheel steering => press [shift+/] to toggle
 - landing gear => press [G] to toggle
 
 ## Target, shoot, defend ##
 - radar cursor movement => press/hold [shift+Arrows]
 - target mgmt switch => [shift+Home/End/Del/PgDn]
-- display mgmt switch => [alt+Home/End] (cycle SOI to left/right MFD and HUD)
-- cursor-zero => press [Pgup]
+- display mgmt switch => [alt+Home/End] (select HUD or left/right MFD as SOI)
+- cursor-zero => press [PgUp]
 - missile-step => press [shift+/] (hold 1s to cycle AA weapons)
 - uncage => press [U]
 - countermeasures (slap-switch) => [S]
 - jammer => press [J] to toggle
-- guns => press/hold [alt+/] or joystick trigger (button1)
-- weapon-release => press/hold [spacebar] or joystick button2
+- guns => press/hold [alt+/] or joystick button1 (trigger)
+- weapon release => press/hold [spacebar] or joystick button2
 
 ## Other stuff helpful to know ##
 - sun-visor => press [alt+V] to toggle
