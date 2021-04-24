@@ -1,1 +1,1 @@
-Welcome to the DragWheel wiki!
+[README](https://github.com/arithex/DragWheel#readme)
