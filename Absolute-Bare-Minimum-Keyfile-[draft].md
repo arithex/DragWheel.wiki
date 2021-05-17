@@ -1,1 +1,1 @@
-[Content Moved](https://github.com/arithex/DragWheel/wiki/Absolute-Bare-Minimum-Keyfile)
+[Content Moved](https://gist.github.com/arithex/5defc84b92f566a1fcb46cafde3f1c8e)
